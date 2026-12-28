@@ -6,6 +6,7 @@ Información del proyecto para exportar aguacate de Tacámbaro, Michoacán, con 
 
 | Carpeta | Contenido |
 | --- | --- |
+| [contrato](contrato/contrato-operativo-borrador-0.1.md) | Contrato operativo, borrador 0.1 **sin aprobar** |
 | [plan](plan/plan-exportador.md) | Plan exportador completo |
 | [presentacion](presentacion/presentacion-equipo.pdf) | Presentación para el equipo en PDF, [notas del orador](presentacion/notas-del-orador.md) y archivos fuente |
 | [huertas](huertas/huertas.md) | Superficie, producción estimada y datos por confirmar |
