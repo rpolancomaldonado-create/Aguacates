@@ -143,7 +143,7 @@ El proyecto avanza por cinco compuertas. Pol abre cada una cuando sus requisitos
 | Compuerta | Requisitos |
 | --- | --- |
 | A. Constituir la empresa | Opinión escrita de abogado y fiscalista sobre la compra de fruta empacada, el objeto social y quién aparece como exportador |
-| B. Ir a la feria | Empresa constituida; marca buscada y solicitada en el IMPI; precio y volumen indicativos de 2 o 3 empacadoras; ficha de producto; hoja de margen |
+| B. Ir a la feria CPMA, 13 al 15 de abril de 2027 | Empresa constituida; marca buscada y solicitada en el IMPI; precio y volumen indicativos de 2 o 3 empacadoras; ficha de producto; hoja de margen |
 | C. Firmar el primer pedido | Límites de la sección 7 definidos; contrato con la empacadora listo, con no elusión, precio por calibre y quién paga los rechazos; requisitos de Canadá confirmados |
 | D. Embarcar el piloto | Pedido en etapa Comprado y documentos completos. El plan lo prevé de 1 o 2 contenedores, entre agosto y octubre de 2027 |
 | E. Crecer | Piloto Cerrado con margen real positivo, sin rechazos graves, y un cliente dispuesto a repetir |
@@ -165,6 +165,7 @@ El proyecto avanza por cinco compuertas. Pol abre cada una cuando sus requisitos
 | 14 de diciembre de 2026 | Modelo: comercializadora que compra a la empacadora a precio FCA o FOB y revende al importador |
 | 14 de diciembre de 2026 | Puestos de Pol, Fernanda, Diego y Ale Colin; agrónomo externo por ahora |
 | 17 de diciembre de 2026 | Antes de la feria: marca, empresa constituida y producto asegurado. Los clientes se buscan en Canadá |
+| 27 de diciembre de 2026 | La feria es la [CPMA de Vancouver](https://convention.cpma.ca/exhibitors/), del 13 al 15 de abril de 2027 |
 
 **Propuestas nuevas de este borrador.** Los principios 3 a 9, las revisiones de la sección 5, las etapas, las compuertas y las reglas de incidencias quedan cerradas cuando Pol apruebe la versión 1.0.
 
@@ -173,13 +174,12 @@ El proyecto avanza por cinco compuertas. Pol abre cada una cuando sus requisitos
 1. **Quién aparece como exportador.** Con FCA o FOB, [el vendedor hace el despacho de exportación](https://www.dhl.com/mx-es/home/global-forwarding/centro-de-capacitacion-en-transporte-de-mercancias/explicacion-de-los-incoterms.html), y aquí el vendedor es la empacadora. Si Pol quiere que la exportadora sea su empresa, hay que revisarlo con el agente aduanal y el fiscalista. De eso dependen el certificado laboral y el IVA.
 2. **Alcance de la regla del DOF.** El acuerdo no define «comercializador». Falta que un abogado confirme que se puede comprar fruta ya empacada.
 3. **Empacadoras.** En Tacámbaro la familia solo ubica una, y no es seguro que venda todo el volumen. Diego busca una o dos más en otros municipios.
-4. **Feria.** Pol habló de marzo, pero la [CPMA de Vancouver](https://convention.cpma.ca/exhibitors/) es del 13 al 15 de abril de 2027. Falta confirmar si es la misma.
-5. **Datos de las huertas.** Las 52 a 76 toneladas exportables al año son un estimado sobre 8 hectáreas. Faltan variedad, cosechas, calibres y certificación.
-6. **Titulares de las huertas.** El nombre debe coincidir en escrituras o contratos, APEAM o Sanidad y SAT.
-7. **Certificado laboral.** El registro de la cadena de valor corre [del 15 de enero al 7 de marzo de 2027](https://idconline.mx/laboral/2026/11/06/cambios-en-el-cla-alerta-para-exportadores-de-aguacate). Hay que saber si nos toca registrarnos.
-8. **Canadá.** Falta confirmar si la comercializadora debe ser miembro de la DRC, el organismo que resuelve disputas de fruta fresca.
-9. **Límites de dinero** de la sección 7.
-10. **Acuerdo entre participantes:** sociedad, pagos y dedicación, en un documento aparte.
+4. **Datos de las huertas.** Las 52 a 76 toneladas exportables al año son un estimado sobre 8 hectáreas. Faltan variedad, cosechas, calibres y certificación.
+5. **Titulares de las huertas.** El nombre debe coincidir en escrituras o contratos, APEAM o Sanidad y SAT.
+6. **Certificado laboral.** El registro de la cadena de valor corre [del 15 de enero al 7 de marzo de 2027](https://idconline.mx/laboral/2026/11/06/cambios-en-el-cla-alerta-para-exportadores-de-aguacate). Hay que saber si nos toca registrarnos.
+7. **Canadá.** Falta confirmar si la comercializadora debe ser miembro de la DRC, el organismo que resuelve disputas de fruta fresca.
+8. **Límites de dinero** de la sección 7.
+9. **Acuerdo entre participantes:** sociedad, pagos y dedicación, en un documento aparte.
 
 ## 12. Versiones y aprobación
 
